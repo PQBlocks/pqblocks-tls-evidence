@@ -1,0 +1,24 @@
+[package]
+name = "pqblocks-tls-evidence"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["PQBlocks <contact@pqblocks.org>"]
+description = "Capture locally negotiated rustls key exchange evidence without logging peer or session data"
+homepage = "https://pqblocks.org/"
+keywords = ["rustls", "tls", "post-quantum", "ml-kem", "telemetry"]
+categories = ["cryptography", "network-programming"]
+include = ["src/**", "tests/**", "examples/**", "benches/**", "Cargo.lock", "*.md", "LICENSE", "NOTICE", "CITATION.cff", "deny.toml"]
+
+[dependencies]
+rustls = { version = "0.23.49", default-features = false, features = ["std"] }
+serde = { version = "1", default-features = false, features = ["derive"] }
+
+[dev-dependencies]
+rustls = { version = "0.23.49", default-features = false, features = ["std", "tls12", "aws_lc_rs"] }
+rcgen = { version = "0.14.12", default-features = false, features = ["aws_lc_rs"] }
+serde_json = "1"
+
+[[bench]]
+name = "capture"
+harness = false
