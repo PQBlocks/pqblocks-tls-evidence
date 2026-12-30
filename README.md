@@ -6,6 +6,8 @@
 
 A service can enable hybrid key exchange and still negotiate X25519. This Rust library records the group rustls observed on one completed local connection. It preserves unavailable observations, distinguishes session resumption and exports five fields through Serde.
 
+[Crate](https://crates.io/crates/pqblocks-tls-evidence) · [API documentation](https://docs.rs/pqblocks-tls-evidence) · [Source](https://github.com/PQBlocks/pqblocks-tls-evidence)
+
 ## Try the examples
 
 From the unpacked crate, run two in-memory connections with disposable certificates. Dependencies must be available locally or downloadable by Cargo.
@@ -25,11 +27,11 @@ Cipher suite choice can vary. The second example resumes TLS 1.2 and reports `"n
 
 ## Integrate into a service
 
-Use a path to the unpacked preview. This example assumes a sibling checkout. Keep your application's existing rustls provider and TLS features. The adapter itself selects no provider.
+Keep your application's existing rustls provider and TLS features. The adapter itself selects no provider.
 
 ```toml
 [dependencies]
-pqblocks-tls-evidence = { path = "../pqblocks-tls-evidence" }
+pqblocks-tls-evidence = "0.1.0"
 rustls = { version = "0.23.49", default-features = false, features = ["std"] }
 serde_json = "1"
 ```
