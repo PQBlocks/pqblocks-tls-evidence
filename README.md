@@ -1,6 +1,10 @@
 # PQBlocks TLS Evidence
 
-![Status](https://img.shields.io/badge/status-developer%20preview-475569) ![License](https://img.shields.io/badge/license-Apache--2.0-475569)
+[![crates.io](https://img.shields.io/crates/v/pqblocks-tls-evidence.svg)](https://crates.io/crates/pqblocks-tls-evidence)
+[![API docs](https://docs.rs/pqblocks-tls-evidence/badge.svg)](https://docs.rs/pqblocks-tls-evidence/)
+[![Rust checks](https://github.com/PQBlocks/pqblocks-tls-evidence/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PQBlocks/pqblocks-tls-evidence/actions/workflows/ci.yml)
+[![License](https://img.shields.io/crates/l/pqblocks-tls-evidence.svg)](https://github.com/PQBlocks/pqblocks-tls-evidence/blob/main/LICENSE)
+[![Developer preview](https://img.shields.io/badge/status-developer%20preview-475569)](https://github.com/PQBlocks/pqblocks-tls-evidence/blob/main/VERIFICATION_REPORT.md)
 
 **Version 0.1.0 · Developer preview** by [PQBlocks](https://pqblocks.org/).
 
